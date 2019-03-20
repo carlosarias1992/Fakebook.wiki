@@ -18,6 +18,7 @@ Fakebook, a faithful clone of Facebook, is a social media application that makes
 * Users can view other users' profiles. 
 * Only users that are friends can see each other's timeline.
 * Users that are not logged in can see other users' profiles, but they can only see limited information.
+* Users that are not logged in can see posts that are made public. 
 
 ### 5. Friending (04/01/2019, 1 day)
 
@@ -37,8 +38,42 @@ Fakebook, a faithful clone of Facebook, is a social media application that makes
 ## Bonus Features: 
 
 ### 8. Notifications (Tommy Pickles commented on your wall)
+
+* Notifications will update in real time using web sockets.
+* A user will receive notifications when: 
+   * _Someone posts on the user's wall_
+   * _The user receives a message_
+   * _Someone likes or comments on the user's posts/comments_
+   * _The user is mentioned in a post or comment_
+   * _Friends' birthdays_
+
 ### 9. Likes
+
+* A logged in user can like posts or comments. 
+
 ### 10. Comments on a comment
+
+* Logged in users can comment on a comment. 
+* There is no limit to the number of child comments. 
+
 ### 11. Search
+
+* Logged in users can search for other users. 
+* Results from the search query will lead to a user's profile page. 
+
 ### 12. Messaging
+
+* Real-time messaging enabled through web sockets. 
+* "Typing" indicator that shows when a user is typing. 
+* "Logged in" indicator that shows who is online. 
+* Users can share photos and attachments through the messaging app.
+
 ### 13. Pictures/albums
+
+* Logged in users can post single pictures. 
+* Logged in users can share multiple pictures at once. 
+* Logged in users can create albums to group different pictures. 
+
+### 14. Mentions
+
+* A logged in user can mention another user in a post or comment only if they are friends. 
