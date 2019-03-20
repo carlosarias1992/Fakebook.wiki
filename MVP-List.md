@@ -1,8 +1,4 @@
-# MVP List 
-
-Fakebook, a faithful clone of Facebook, is a social media application that makes it easy for everyone to share with family and friends over the internet. 
-
-***
+Fakebook, a faithful clone of Facebook, is a social media application that makes it easy for everyone to share with family and friends over the internet.
 
 ## Basic Features: 
 
