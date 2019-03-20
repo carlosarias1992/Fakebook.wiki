@@ -19,15 +19,18 @@ Fakebook, a faithful clone of Facebook, is a social media application that makes
 * Only users that are friends can see each other's timeline.
 * Users that are not logged in can see other users' profiles, but they can only see limited information.
 * Users that are not logged in can see posts that are made public. 
+* Users can post a profile picture and edit it if needed. 
 
 ### 5. Friending (04/01/2019, 1 day)
 
 * A user can send a request to another user to become friends.
 * A user can accept or deny a friend request. 
+* Users can view all friend requests and accept or deny a request on the same page. 
 
 ### 6. Comments/posting on each others’ walls (04/02/2019, 1 day)
 
 * Only users that are friends can comment or post on each other's walls or posts. 
+* Users can edit or delete comments/posts. 
 
 ### 7. News Feed (04/03/2019, 2 days)
 
@@ -49,7 +52,8 @@ Fakebook, a faithful clone of Facebook, is a social media application that makes
 
 ### 9. Likes
 
-* A logged in user can like posts or comments. 
+* A logged in user can like posts/comments. 
+* A user can also unlike posts/comments.
 
 ### 10. Comments on a comment
 
