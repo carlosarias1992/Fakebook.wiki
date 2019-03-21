@@ -118,43 +118,23 @@ _`publication_type` includes: `"friends"`, `"public"`, `"only_me"`_
 _`type` includes: `"birthday"`, `"comment"`, `"message"`, `"post"`_
 
    
-## `post_likes` 
+## `likes` 
    
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign_key |
-| post_id     | integer   | not null, indexed, foreign_key |
-| type        | string    | `default: "like"`              |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| user_id       | integer   | not null, indexed, foreign_key |
+| type          | string    | `default: "like"`              |
+| likeable_id   | integer   | not null, indexed, foreign_key |
+| likeable_type | string    | not null                       |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
 
 * `user_id` references `users`
-* `post_id` references `posts`
 * index on `[:user_id, :post_id], unique: true`
 * index on `:post_id, unique: true`
-
-_We don't need a separate index for `user_id` because the first index automatically adds it for us_
-_`type` includes: `"like"`, `"love"`, `"haha"`, `"wow"`, `"sad"`, `"angry"`_
-
-   
-## `comment_likes`
-
-   
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign_key |
-| comment_id  | integer   | not null, indexed, foreign_key |
-| type        | string    | `default: "like"`              |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-
-* `user_id` references `users`
-* `comment_id` references `comments`
-* index on `[:user_id, :comment_id], unique: true`
-* index on `:comment_id, unique: true`
+* `likeable_id` references `comments` or `posts` depending on the `likeable_type`
 
 _We don't need a separate index for `user_id` because the first index automatically adds it for us_
 _`type` includes: `"like"`, `"love"`, `"haha"`, `"wow"`, `"sad"`, `"angry"`_
