@@ -181,7 +181,7 @@ _`type` includes: `"like"`, `"love"`, `"haha"`, `"wow"`, `"sad"`, `"angry"`_
 * `album_id` references `albums`
 * `tag_ids` references `users`
 
-_`type` include: `"photo"`, `"cover"`, `"profile"`_
+_`type` includes: `"photo"`, `"cover"`, `"profile"`_
    
 
 ## `albums`
