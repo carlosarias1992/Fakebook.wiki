@@ -1,5 +1,5 @@
 ## `users`
-
+   
 
 | column name        | data type | details                        |
 |--------------------|-----------|--------------------------------|
@@ -22,11 +22,11 @@
 | website            | string    |                                |
 | created_at         | datetime  | not null                       |
 | updated_at         | datetime  | not null                       |
-
+   
 
 ## `friends`
 
-
+   
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | id                | integer   | not null, primary key          |
@@ -43,9 +43,9 @@
 
 _We don't need a separate index for `user_id` because the first index automatically adds it for us_
 
-
+   
 ## `posts`
-
+   
 
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
@@ -75,10 +75,10 @@ _We don't need a separate index for `user_id` because the first index automatica
 
 _`publication_type` includes: `"friends"`, `"public"`, `"only_me"`_
 
-
+   
 ## `comments`
 
-
+   
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -96,9 +96,9 @@ _`publication_type` includes: `"friends"`, `"public"`, `"only_me"`_
 * `post_id` references `posts`
 * `parent_id` references `comments`
 
-
+   
 ## `notifications`
-
+   
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -117,9 +117,9 @@ _`publication_type` includes: `"friends"`, `"public"`, `"only_me"`_
 
 _`type` includes: `"birthday"`, `"comment"`, `"message"`, `"post"`_
 
-
+   
 ## `post_likes` 
-
+   
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -138,10 +138,10 @@ _`type` includes: `"birthday"`, `"comment"`, `"message"`, `"post"`_
 _We don't need a separate index for `user_id` because the first index automatically adds it for us_
 _`type` includes: `"like"`, `"love"`, `"haha"`, `"wow"`, `"sad"`, `"angry"`_
 
-
+   
 ## `comment_likes`
 
-
+   
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -159,9 +159,9 @@ _`type` includes: `"like"`, `"love"`, `"haha"`, `"wow"`, `"sad"`, `"angry"`_
 _We don't need a separate index for `user_id` because the first index automatically adds it for us_
 _`type` includes: `"like"`, `"love"`, `"haha"`, `"wow"`, `"sad"`, `"angry"`_
 
-
+   
 ## `photos`
-
+   
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -182,10 +182,10 @@ _`type` includes: `"like"`, `"love"`, `"haha"`, `"wow"`, `"sad"`, `"angry"`_
 * `tag_ids` references `users`
 
 _`type` include: `"photo"`, `"cover"`, `"profile"`_
-
+   
 
 ## `albums`
-
+   
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -203,9 +203,9 @@ _`type` include: `"photo"`, `"cover"`, `"profile"`_
 * `location_id` references `locations`
 * `tag_ids` references `users`
 
-
+   
 ## `locations`
-
+   
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -217,10 +217,10 @@ _`type` include: `"photo"`, `"cover"`, `"profile"`_
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-
+   
 ## `feelings`
 
-
+   
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -230,10 +230,10 @@ _`type` include: `"photo"`, `"cover"`, `"profile"`_
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-
+   
 ## `backgrounds`
 
-
+   
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -241,9 +241,9 @@ _`type` include: `"photo"`, `"cover"`, `"profile"`_
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-
+   
 ## `messages`
-
+   
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
