@@ -1,40 +1,42 @@
+# Basic Features:
+
 ## `users`
    
 
-| column name        | data type | details                        |
-|--------------------|-----------|--------------------------------|
-| id                 | integer   | not null, primary key          |
-| username           | string    | not null, indexed, unique      |
-| password_digest    | string    | not null                       |
-| session_token      | string    | not null, indexed, unique      |
-| first_name         | string    | not null                       |
-| last_name          | string    | not null                       |
-| birth_date         | datetime  | not null                       |
-| gender             | string    | not null                       |
-| interested_in      | string    |                                |
-| languages          | string    |                                |
-| religion           | string    |                                |
-| political_views    | string    |                                |
-| about_you          | text      |                                |
-| name_pronunciation | string    |                                |
-| other_names        | string    |                                |
-| favorite_quotes    | text      |                                |
-| website            | string    |                                |
-| created_at         | datetime  | not null                       |
-| updated_at         | datetime  | not null                       |
+| column name          | data type | details                        |
+|----------------------|-----------|--------------------------------|
+| id                   | integer   | not null, primary key          |
+| username             | string    | not null, indexed, unique      |
+| password_digest      | string    | not null                       |
+| session_token        | string    | not null, indexed, unique      |
+| first_name           | string    | not null                       |
+| last_name            | string    | not null                       |
+| birth_date           | datetime  | not null                       |
+| gender               | string    | not null                       |
+| *interested_in*      | string    |                                |
+| *languages*          | string    |                                |
+| *religion*           | string    |                                |
+| *political_views*    | string    |                                |
+| *about_you*          | text      |                                |
+| *name_pronunciation* | string    |                                |
+| *other_names*        | string    |                                |
+| *favorite_quotes*    | text      |                                |
+| *website*            | string    |                                |
+| created_at           | datetime  | not null                       |
+| updated_at           | datetime  | not null                       |
    
 
 ## `friends`
 
    
-| column name       | data type | details                        |
-|-------------------|-----------|--------------------------------|
-| id                | integer   | not null, primary key          |
-| user_id           | integer   | not null, indexed, foreign_key |
-| friend_id         | integer   | not null, indexed, foreign_key |
-| relationship_type | string    | not null, `default: "friends"` |
-| created_at        | datetime  | not null                       |
-| updated_at        | datetime  | not null                       |
+| column name         | data type | details                        |
+|---------------------|-----------|--------------------------------|
+| id                  | integer   | not null, primary key          |
+| user_id             | integer   | not null, indexed, foreign_key |
+| friend_id           | integer   | not null, indexed, foreign_key |
+| *relationship_type* | string    | not null, `default: "friends"` |
+| created_at          | datetime  | not null                       |
+| updated_at          | datetime  | not null                       |
 
 * `user_id` references `users`
 * `friend_id` references `users`
@@ -47,33 +49,31 @@ _We don't need a separate index for `user_id` because the first index automatica
 ## `posts`
    
 
-| column name      | data type | details                        |
-|------------------|-----------|--------------------------------|
-| id               | integer   | not null, primary key          |
-| author_id        | integer   | not null, indexed, foreign_key |
-| content          | text      | not null                       |
-| photo_ids        | integer   | `default: []`, foreign_keys    |
-| tag_ids          | integer   | `default: []`, foreign_keys    |
-| publication_type | string    | `default: "public"`            |
-| feeling_id       | string    | not null, indexed, foreign_key |
-| background_id    | integer   | indexed, foreign_key           |
-| life_event       | boolean   | `default: false`               |
-| event_category   | string    | not null                       |
-| event_title      | string    | not null                       |
-| event_type       | string    |                                |
-| event_date       | datetime  | not null                       |
-| location_id      | integer   | indexed, foreign_key           |
-| created_at       | datetime  | not null                       |
-| updated_at       | datetime  | not null                       |
+| column name        | data type | details                        |
+|--------------------|-----------|--------------------------------|
+| id                 | integer   | not null, primary key          |
+| author_id          | integer   | not null, indexed, foreign_key |
+| content            | text      | not null                       |
+| photo_ids          | integer   | `default: []`, foreign_keys    |
+| *publication_type* | string    | `default: "public"`            |
+| *feeling_id*       | string    | not null, indexed, foreign_key |
+| *background_id*    | integer   | indexed, foreign_key           |
+| *life_event*       | boolean   | `default: false`               |
+| *event_category*   | string    | not null                       |
+| *event_title*      | string    | not null                       |
+| *event_type*       | string    |                                |
+| *event_date*       | datetime  | not null                       |
+| *location_id*      | integer   | indexed, foreign_key           |
+| created_at         | datetime  | not null                       |
+| updated_at         | datetime  | not null                       |
 
 * `author_id` references `users`
-* `tag_ids` references `users`
 * `location_id` references `locations`
 * `photo_id` references `photos`
 * `feeling_id` references `feelings`
-* `background_id` references `backgrounds`
+* `background_id` references `photos`
 
-_`publication_type` includes: `"friends"`, `"public"`, `"only_me"`_
+_`publication_type` includes: `"friends"`, `"public"`, `"private"`_
 
    
 ## `comments`
@@ -84,17 +84,16 @@ _`publication_type` includes: `"friends"`, `"public"`, `"only_me"`_
 | id          | integer   | not null, primary key          |
 | author_id   | integer   | not null, indexed, foreign_key |
 | post_id     | integer   | not null, indexed, foreign_key |
-| parent_id   | integer   | not null, indexed, foreign_key |
-| tag_ids     | integer   | `default: []`, foreign_keys    |
+| *parent_id* | integer   | not null, indexed, foreign_key |
 | content     | text      | not null                       |
-| image_url   | string    |                                |
+| *photo_ids* | integer   | `default: []`, foreign_keys    |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 * `author_id` references `users`
-* `tag_ids` references `users`
 * `post_id` references `posts`
 * `parent_id` references `comments`
+* `photo_ids` references `photos`
 
    
 ## `notifications`
@@ -106,8 +105,8 @@ _`publication_type` includes: `"friends"`, `"public"`, `"only_me"`_
 | user_id     | integer   | not null, indexed, foreign_key |
 | content     | string    | not null                       |
 | post_id     | integer   | not null, indexed, foreign_key |
-| page_url    | string    |                                |
-| type        | string    | not null                       |
+| *page_url*  | string    |                                |
+| *type*      | string    | not null                       |
 | read        | boolean   | `default: false`               |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
@@ -125,7 +124,7 @@ _`type` includes: `"birthday"`, `"comment"`, `"message"`, `"post"`_
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | user_id       | integer   | not null, indexed, foreign_key |
-| type          | string    | `default: "like"`              |
+| *type*        | string    | `default: "like"`              |
 | likeable_id   | integer   | not null, indexed, foreign_key |
 | likeable_type | string    | not null                       |
 | created_at    | datetime  | not null                       |
@@ -143,26 +142,27 @@ _`type` includes: `"like"`, `"love"`, `"haha"`, `"wow"`, `"sad"`, `"angry"`_
 ## `photos`
    
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign_key |
-| tag_ids     | integer   | `default: []`, foreign_keys    |
-| location_id | integer   | indexed, foreign_key           |
-| album_id    | integer   | indexed, foreign_key           |
-| image_url   | string    | not null                       |
-| type        | string    | `default: "photo"`             |
-| date_taken  | datetime  |                                |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| user_id       | integer   | not null, indexed, foreign_key |
+| *location_id* | integer   | indexed, foreign_key           |
+| *album_id*    | integer   | indexed, foreign_key           |
+| image_url     | string    | not null                       |
+| type          | string    | `default: "photo"`             |
+| date_taken    | datetime  |                                |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
 
 * `user_id` references `users`
 * `location_id` references `locations`
 * `album_id` references `albums`
-* `tag_ids` references `users`
 
 _`type` includes: `"photo"`, `"cover"`, `"profile"`_
-   
+  
+> All bolded columns refer to bonus features 
+
+# Bonus Features:
 
 ## `albums`
    
@@ -211,17 +211,6 @@ _`type` includes: `"photo"`, `"cover"`, `"profile"`_
 | updated_at  | datetime  | not null              |
 
    
-## `backgrounds`
-
-   
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| image_url   | string    | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-
-   
 ## `messages`
    
 
@@ -252,3 +241,22 @@ _`type` includes: `"photo"`, `"cover"`, `"profile"`_
 | updated_at          | datetime  | not null                       |
 
 * `chat_group_admin_id` references `users`
+
+
+## `tags`
+   
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| owner_id      | integer   | not null, indexed, foreign_key |
+| tagged_user_id| integer   | not null, indexed, foreign_key |
+| *type*        | string    | `default: "like"`              |
+| taggable_id   | integer   | not null, indexed, foreign_key |
+| taggable_type | string    | not null                       |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
+
+
+* `owner_id` references `users`
+* `tagged_user_id` references `users`
