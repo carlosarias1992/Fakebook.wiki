@@ -1,4 +1,5 @@
-`{
+```json
+{
   entities: {
     posts: {
       1: {
@@ -86,4 +87,5 @@
     sign_up_form: ["First name cannot be blank", "Last name cannot be blank"],
   },
   session: { currentUserId: 31 }
-}`
+}
+```
