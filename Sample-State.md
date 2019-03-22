@@ -50,7 +50,7 @@
         first_name: "Richard",
         last_name: "Simmons",
         image_url: "images/50883596_10217890423241082_3225210845168402432_n.jpg",
-        birthdate: "1992-01-03 00:00:00 UTC",
+        birth_date: "1992-01-03 00:00:00 UTC",
         gender: "M",
         interested_in: "women",
         languages: null, 
