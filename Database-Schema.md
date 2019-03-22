@@ -238,3 +238,17 @@ _`type` includes: `"photo"`, `"cover"`, `"profile"`_
 
 * `sender_id` references `users`
 * `receiver_id` references `users`
+
+
+## `groups`
+
+
+| column name         | data type | details                        |
+|---------------------|-----------|--------------------------------|
+| id                  | integer   | not null, primary_key          |
+| name                | string    | not null                       |
+| chat_group_admin_id | integer   | not null, indexed, foreign_key |
+| created_at          | datetime  | not null                       |
+| updated_at          | datetime  | not null                       |
+
+* `chat_group_admin_id` references `users`
