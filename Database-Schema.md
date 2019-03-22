@@ -240,7 +240,7 @@ _`type` includes: `"photo"`, `"cover"`, `"profile"`_
 * `receiver_id` references `users`
 
 
-## `groups`
+## `chat_groups`
 
 
 | column name         | data type | details                        |
