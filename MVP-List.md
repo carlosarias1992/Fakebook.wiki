@@ -81,3 +81,7 @@ Fakebook, a faithful clone of Facebook, is a social media application that makes
 ### 14. Mentions
 
 * A logged in user can mention another user in a post or comment only if they are friends. 
+
+### 15. Profiles 
+
+* Users that are not logged in can see posts that are made public. 
