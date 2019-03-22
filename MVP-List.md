@@ -8,11 +8,9 @@ Fakebook, a faithful clone of Facebook, is a social media application that makes
 * Users can explore the site with a demo login.
 * Users can't use certain features without logging in (creating posts, likes, or comments).
 
-### 2. Production README (03/28/2019, 0.5 days)
+### 2. Hosting on Heroku (03/28/2019)
 
-### 3. Hosting on Heroku (03/28/2019, 0.5 days)
-
-### 4. Profiles (03/29/2019, 1 day)
+### 3. Profiles (03/29/2019, 1 day)
 
 * Users can view their own profiles.
 * Users can view other users' profiles. 
@@ -21,22 +19,24 @@ Fakebook, a faithful clone of Facebook, is a social media application that makes
 * Users that are not logged in can see posts that are made public. 
 * Users can post a profile picture and edit it if needed. 
 
-### 5. Friending (04/01/2019, 1 day)
+### 4. Friending (04/01/2019, 1 day)
 
 * A user can send a request to another user to become friends.
 * A user can accept or deny a friend request. 
 * Users can view all friend requests and accept or deny a request on the same page. 
 
-### 6. Comments/posting on each others’ walls (04/02/2019, 1 day)
+### 5. Comments/posting on each others’ walls (04/02/2019, 1 day)
 
 * Only users that are friends can comment or post on each other's walls or posts. 
 * Users can edit or delete comments/posts. 
 
-### 7. News Feed (04/03/2019, 2 days)
+### 6. News Feed (04/03/2019, 2 days)
 
 * The news feed for each user will populate with posts from other users. 
 * The news feed will also show the posts created by the logged in user.
 * Users that are not logged in cannot see the news feed.
+
+### 7. Production README (04/04/2019, 0.5 days)
 
 ## Bonus Features: 
 
