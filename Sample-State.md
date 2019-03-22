@@ -38,7 +38,7 @@
         parent_id: undefined
       }
     },
-    friends: {
+    users: {
       9: {
         id: 9,
         first_name: "Gloria",
