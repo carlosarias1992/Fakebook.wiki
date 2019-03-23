@@ -160,7 +160,7 @@ _`type` includes: `"like"`, `"love"`, `"haha"`, `"wow"`, `"sad"`, `"angry"`_
 
 _`type` includes: `"photo"`, `"cover"`, `"profile"`_
   
-> All bolded columns refer to bonus features 
+> All italicized columns refer to bonus features 
 
 # Bonus Features:
 
