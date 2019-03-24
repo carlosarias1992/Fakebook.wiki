@@ -1,4 +1,4 @@
-# Welcome to the Fakebook wiki!
+## Welcome to the Fakebook wiki!
 
 ### Design Documents
 
