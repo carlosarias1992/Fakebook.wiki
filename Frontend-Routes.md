@@ -1,8 +1,8 @@
 Our components are organized as follows:
 
 * `Root`
-* * `App`
-* * * (main component goes here)
+  * `App`
+    * (main component goes here)
 
 The following routes, defined in App, will render their respective components:
 
