@@ -39,14 +39,14 @@
 | created_at          | datetime  | not null                       |
 | updated_at          | datetime  | not null                       |
 
-* `user_id` references `users`
-* `friend_id` references `users`
+* `sender_id` references `users`
+* `receiver_id` references `users`
 * index on `[:user_id, :friend_id], unique: true`
 * index on `:friend_id, unique: true`
 * `status` includes: `"pending"`, `"approved"`, `"deny"`
 * `relationship_type` includes: `"Mother"`, `"Father"`, `"Daughter"`, `"Son"`, `"Sister"`, `"Brother"`, `"Aunt"`, `"Uncle"`, `"Niece"`, `"Nephew"`, `"Cousin (female)"`, `"Cousin (male)"`, `"Grandmother"`, `"Grandfather"`, `"Granddaughter"`, `"Grandson"`, `"Stepsister"`, `"Stepbrother"`, `"Stepmother"`, `"Stepfather"`, `"Stepdaughter"`, `"Stepson"`, `"Sister-in-law"`, `"Brother-in-law"`, `"Mother-in-law"`, `"Father-in-law"`, `"Daughter-in-law"`, `"Son-in-law"`, `"Sibling (gender neutral)"`, `"Parent (gender neutral)"`, `"Child (gender neutral)"`, `"Sibling of Parent (gender neutral)"`, `"Child of Sibling (gender neutral)"`, `"Cousin (gender neutral)"`, `"Grandparent (gender neutral)"`, `"Grandchild (gender neutral)"`, `"Step Sibling (gender neutral)"`, `"Step Parent (gender neutral)"`, `"Step Child (gender neutral)"`, `"Sibling-in-law (gender neutral)"`, `"Parent-in-law (gender neutral)"`, `"Child-in-law (gender neutral)"`, `"Pet (gender neutral)"`
 
-_We don't need a separate index for `user_id` because the first index automatically adds it for us_
+_We don't need a separate index for `sender_id` because the first index automatically adds it for us_
 
    
 ## `posts`
