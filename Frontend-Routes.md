@@ -7,33 +7,34 @@ Our components are organized as follows:
 The following routes, defined in App, will render their respective components:
 
 * `/`
-* * Will render `LoggedOut` component if user is not logged in. Otherwise, it will render the `feed` component.
+  * Will render `LoggedOut` component if user is not logged in. Otherwise, it will render the `feed` component.
 * `/login`
-* * `LoggedOut`
+  * `LoggedOut`
 * `/signup`
-* * `LoggedOut`
+  * `LoggedOut`
 * `/feed`
-* * `NavBar`
-* * `PostForm`
-* * `PostIndex`
-* * * `PostIndexItem`
-* * `StoriesIndex`
-* * * `StoryIndexItem`
-* * `HighlightsIndex`
-* * * `HighlightsIndexItem`
-* * `AdIndex`
-* * * `AdIndexItem`
+  * `NavBar`
+  * `PostForm`
+  * `PostIndex`
+    * `PostIndexItem`
+  * `StoriesIndex`
+    * `StoryIndexItem`
+  * `HighlightsIndex`
+    * `HighlightsIndexItem`
+  * `AdIndex`
+    * `AdIndexItem`
 * `/users/:userId`
-* * `Profile`
-* * * `FriendsIndex`
-* * * * `FriendsIndexItem`
-* * * `PhotosIndex`
-* * * * `PhotosIndexItem`
-* * * `PostIndex`
-* * * * `PostIndexItem`
-* * * `Cover`
-* * * * `ProfilePicture`
-* * * `PostForm`
+  * `Profile`
+    * `FriendsIndex`
+      * `FriendsIndexItem`
+    * `PhotosIndex`
+      * `PhotosIndexItem`
+    * `PostIndex`
+      * `PostIndexItem`
+    * `Cover`
+      * `ProfilePicture`
+    * `PostForm`
 * `/posts/:postId`
-* * `PostShow`
-* * `FriendRequests`
+  * `PostShow`
+  * `FriendRequestsIndex`
+    * `FriendResquestsIndexItem`
