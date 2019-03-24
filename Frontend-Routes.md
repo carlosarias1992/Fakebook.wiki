@@ -17,6 +17,8 @@ The following routes, defined in App, will render their respective components:
   * `PostForm`
   * `PostIndex`
     * `PostIndexItem`
+      * `CommentsIndex`
+        * `CommentsIndexItem`
   * `StoriesIndex`
     * `StoryIndexItem`
   * `HighlightsIndex`
@@ -31,10 +33,14 @@ The following routes, defined in App, will render their respective components:
       * `PhotosIndexItem`
     * `PostIndex`
       * `PostIndexItem`
+        * `CommentsIndex`
+          * `CommentsIndexItem`
     * `Cover`
       * `ProfilePicture`
     * `PostForm`
 * `/posts/:postId`
   * `PostShow`
+    * `CommentsIndex`
+      * `CommentsIndexItem`
   * `FriendRequestsIndex`
     * `FriendResquestsIndexItem`
