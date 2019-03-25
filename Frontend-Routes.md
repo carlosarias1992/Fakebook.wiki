@@ -7,11 +7,11 @@ Our components are organized as follows:
 The following routes, defined in App, will render their respective components:
 
 * `/`
-  * Will render `LoggedOut` component if user is not logged in. Otherwise, it will render the `feed` component.
+  * `Splash`
 * `/login`
-  * `LoggedOut`
+  * `Splash`
 * `/signup`
-  * `LoggedOut`
+  * `Splash`
 * `/feed`
   * `NavBar`
   * `PostForm`
