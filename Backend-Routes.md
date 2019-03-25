@@ -33,3 +33,9 @@
 ### `friends`
 
 * `GET` to `/api/users/:user_id/friends` returns all friends of the specified user
+* `DELETE` to `/api/users/:user_id/friends/:id` removes a friendship connection between two users
+
+### `photos`
+
+* `GET` to `/api/users/:user_id/photos` returns all photos for the specified user
+* `DELETE` to `/api/users/:user_id/photos/:id` removes a specific picture belonging to the specified user
