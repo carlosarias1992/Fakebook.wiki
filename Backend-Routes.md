@@ -6,7 +6,8 @@
 
 ### `users`
 
-* `GET` to `/api/users` returns user information corresponding to the specified user. 
+* `GET` to `/api/users/:id` returns user information corresponding for the specified user as per the `:id` wildcard. 
+* `GET` to `/api/users` returns all users. 
 * `POST` to `/api/users` - sign up.
 
 ### `session`
@@ -24,5 +25,11 @@
 
 ### `likes`
 
-* `POST` to `/api/likeable/:likeable_id/likes` allows us to like a post or a comment (likeable component)
-* `DELETE` to `/api/likeable/:likeable_id/likes` unlikes a post or a comment
+* `POST` to `/api/posts/:post_id/likes` allows us to like a post
+* `DELETE` to `/api/posts/:post_id/likes` unlikes a post 
+* `POST` to `/api/comment/:comment_id/likes` allows us to like a comment
+* `DELETE` to `/api/comment/:comment_id/likes` unlikes a comment
+
+### `friends`
+
+* `GET` to `/api/users/:user_id/friends` returns all friends of the specified user
